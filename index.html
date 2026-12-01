@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Qui-Bike</title>
   <meta name="description" content="Percorsi MTB e gravel con difficoltà, fondo, lunghezza e dislivello, fontanelle e officine bici vicino a te, da OpenStreetMap">
-  <meta name="theme-color" content="#0b0c0d">
+  <meta name="theme-color" content="#000000">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="favicon-64.png" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -17,7 +17,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="qui-tema.css?v=1">
 </head>
 <body>
   <div class="app">
@@ -157,14 +158,14 @@
       </div>
 
       <div class="fab-azioni">
-        <button class="pill-azione officina" id="btn-officina" type="button" title="Attrezzi o officina più vicina" aria-label="Mostra la colonnina attrezzi o l'officina bici più vicina">Officina più vicina</button>
-        <button class="pill-azione acqua" id="btn-acqua" type="button" title="La fontanella più vicina" aria-label="Mostra la fontanella più vicina">Fontanella più vicina</button>
+        <button class="pill-azione accento" id="btn-officina" type="button" title="Attrezzi o officina più vicina" aria-label="Mostra la colonnina attrezzi o l'officina bici più vicina">Officina più vicina</button>
+        <button class="pill-azione blu" id="btn-acqua" type="button" title="La fontanella più vicina" aria-label="Mostra la fontanella più vicina">Fontanella più vicina</button>
       </div>
     </main>
 
     <section class="pannello" id="pannello" aria-label="Percorsi e punti vicini" hidden>
       <header class="pannello-testa">
-        <h2 class="titolo-logo"><img src="icon-192.png?v=2" alt="" width="34" height="34"><span>Qui Bike</span></h2>
+        <h2 class="titolo-logo"><img class="logo-chiaro-sfondo" src="logo-qui-bike-scuro.png" alt="Qui Bike" width="136" height="30"><img class="logo-scuro-sfondo" src="logo-qui-bike-chiaro.png" alt="" width="136" height="30"></h2>
         <a class="condividi" id="btn-condividi" href="https://wa.me/" target="_blank" rel="noopener" aria-label="Condividi l'app con un amico su WhatsApp">
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.6 8.4c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.6 1 1.4 1.8 2.4 2.4.2.1.4.1.5 0l.6-.7c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3-.1.7-.6.9-.5.3-1.4.5-2.6.1a9 9 0 0 1-4.6-4.3c-.6-1.2-.4-2.2-.2-2.7Z" fill="currentColor"/></svg>
           <span class="condividi-testo">Condividi</span>
@@ -347,8 +348,8 @@
             <li><span class="g-segno"><span class="g-fab"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><div><b>Aggiorna</b>: riscarica subito i dati da OpenStreetMap.</div></li>
             
             <li><span class="g-segno"><span class="btn-help g-help">HELP</span></span><div><b>HELP</b> (in alto nella pagina Elenco, accanto alla X): apre questa pagina.</div></li>
-            <li><span class="g-segno"><span class="g-pill officina">Officina più vicina</span></span><div><b>Officina più vicina</b> (in basso a sinistra): porta la mappa sulla colonnina attrezzi o sull'officina aperta più vicina.</div></li>
-            <li><span class="g-segno"><span class="g-pill acqua">Fontanella più vicina</span></span><div><b>Fontanella più vicina</b>: porta la mappa sulla fontanella di acqua potabile più vicina.</div></li>
+            <li><span class="g-segno"><span class="g-pill accento">Officina più vicina</span></span><div><b>Officina più vicina</b> (in basso a sinistra): porta la mappa sulla colonnina attrezzi o sull'officina aperta più vicina.</div></li>
+            <li><span class="g-segno"><span class="g-pill blu">Fontanella più vicina</span></span><div><b>Fontanella più vicina</b>: porta la mappa sulla fontanella di acqua potabile più vicina.</div></li>
           </ul>
           <p>Per ingrandire o rimpicciolire la mappa usa due dita.</p>
         </section>

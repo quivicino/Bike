@@ -936,3 +936,36 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .barra-btn { font-size: 13px; padding: 0 6px; }
   .raggio select, .cat-btn { font-size: 13px; }
 }
+
+/* ---- v12: tema comune Qui (qui-tema.css), colori scelti col Simulatore grafica Qui ---- */
+:root { --accento: #96dc00; --qui-blu: #96dc00; --qui-campo: rgba(255,255,255,0.35); }
+@media (prefers-color-scheme: dark) { :root { --qui-campo: rgba(0,0,0,0.35); } }
+/* barra in alto: inizio #000000, centro #5b1574, fine #c828ff */
+body .topbar { background: linear-gradient(90deg, #000000 0%, #2e0b3a 18%, #5b1574 37%, #921fba 62%, #b825ea 87%, #c828ff 100%); }
+/* tasti della barra: restano le forme scelte il 26/11 (angoli 8px, scritta 600) */
+.topbar .barra-btn, .topbar .cat-btn, .topbar .raggio select { box-shadow: none; border-radius: 8px; font-weight: 600; }
+.topbar .barra-btn { flex: 1 1 0; text-align: center; }
+.topbar .barra-btn[aria-expanded="true"], .topbar .barra-btn[aria-pressed="true"] { background: #fff; color: #6f22d6; }
+@media (max-width: 480px) { .topbar .barra-btn { font-size: 13px; padding: 0 6px; } }
+/* pulsanti in basso: opacità 80%, misura piccola scelta il 26/11 */
+.fab-azioni .pill-azione.blu { background: rgba(13, 12, 242, 0.8); }
+.fab-azioni .pill-azione.accento { background: color-mix(in srgb, var(--accento) 80%, transparent); }
+.fab-azioni .pill-azione { height: 42px; padding: 0 18px; box-shadow: var(--ombra); font: 700 16px/1 var(--font-body); letter-spacing: 0; }
+@media (max-width: 480px) { .fab-azioni .pill-azione { height: 36px; padding: 0 14px; font-size: 14px; } }
+.fab-azioni.compatte .pill-azione { height: 40px; padding: 0 12px; font-size: 14px; }
+.g-pill.blu { background: #0d0cf2; }
+/* tasti circolari sulla mappa (posizione, aggiorna) */
+.fab-col .fab:not(.fab-nero) { background: #ffffff; color: #c828df; }
+/* Elenco: logo orizzontale al posto del titolo */
+.pannello-testa .titolo-logo { display: block; margin: 0; line-height: 0; }
+.pannello-testa .titolo-logo img { width: auto; height: 28px; border-radius: 0; }
+.titolo-logo .logo-scuro-sfondo { display: none; }
+@media (prefers-color-scheme: dark) {
+  .titolo-logo .logo-chiaro-sfondo { display: none; }
+  .titolo-logo .logo-scuro-sfondo { display: inline; }
+}
+/* barre di Android (ora e tasti) sempre nere */
+html { background: #000; }
+body::before, body::after { content: ""; position: fixed; left: 0; right: 0; z-index: 5000; background: #000; pointer-events: none; }
+body::before { top: 0; height: env(safe-area-inset-top, 0px); }
+body::after { bottom: 0; height: env(safe-area-inset-bottom, 0px); }
